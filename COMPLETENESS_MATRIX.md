@@ -2,7 +2,7 @@
 
 ML Engineering Curriculum · Level 30 · [learning](https://github.com/ml-engineering-curriculum/nlp-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/nlp-engineer-solutions)
 
-_Generated 2026-11-29 by `aicg org completeness`._
+_Generated 2026-12-27 by `aicg org completeness`._
 
 **Overall: 100%**
 
@@ -15,7 +15,7 @@ _Generated 2026-11-29 by `aicg org completeness`._
 
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
-| `mod-101-tokenization-and-text-foundations` | ✅ Complete | 15,423 | 8 | 5 | — | 5/5 |
+| `mod-101-tokenization-and-text-foundations` | ✅ Complete | 19,963 | 8 | 5 | — | 5/5 |
 | `mod-102-classical-nlp` | ✅ Complete | 19,960 | 10 | 4 | — | 4/4 |
 | `mod-103-text-classification` | ✅ Complete | 20,150 | 8 | 4 | — | 4/4 |
 | `mod-104-sequence-labelling-and-information-extraction` | ✅ Complete | 32,092 | 13 | 5 | — | 5/5 |
